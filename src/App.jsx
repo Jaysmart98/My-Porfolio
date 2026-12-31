@@ -63,6 +63,13 @@ const App = () => {
 
   const projects = [
     {
+        title: "ChoppyChopper",
+        image: "https://res.cloudinary.com/dc4fx7sbe/image/upload/v1798726708/ChoppyChopper_d9i7xf.png",
+        tags: ["Next.js", "React", "TypeScript", "MongoDB", "Node.js", "Tailwind CSS"],
+        description: "A multi-vendor food and grocery delivery marketplace connecting customers with restaurants and stores, featuring vendor management, order processing, rider delivery management, and secure payment integration.",
+        link: "https://choppy-chop.vercel.app/Landingpage"
+    },
+    {
       title: "MedTrack Website",
       image: "https://res.cloudinary.com/dsyq8apha/image/upload/v1768318638/LamdingPageForMedTrack_shmfrs.jpg",
       tags: ["Healthcare", "Node.js", "React", "Mongo.DB"],

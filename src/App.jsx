@@ -103,13 +103,6 @@ const App = () => {
       tags: ["UI Design", "Clean", "CSS"],
       description: "Minimalist and accessible authentication interface with soft aesthetics and focus on UX.",
       link: "https://e-commerce-frontend-ten-inky.vercel.app/Signup#"
-    },
-    {
-      title: "E-Commerce landing Page",
-      image: "https://res.cloudinary.com/dsyq8apha/image/upload/v1764072845/ECommerceCartt_vdbtzx.png",
-      tags: ["Redux", "E-commerce", "Logic"],
-      description: "Functional shopping cart interface featuring real-time price calculations and state management.",
-      link: "https://e-commerce-frontend-ten-inky.vercel.app/"
     }
   ];
 
